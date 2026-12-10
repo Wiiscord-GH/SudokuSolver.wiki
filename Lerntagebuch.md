@@ -1,31 +1,46 @@
-# 1. Seminar – 26.11.2026
+# Lerntagebuch – Sudoku-Löser
 
-## Projektidee
+## 1. Seminar – 26.11.2026
 
-Die Projektidee ist, einen Sudoku-Löser zu entwickeln.
+### Projektidee
+Ziel des Projekts ist die Entwicklung eines Sudoku-Lösers in C.
 
-Zuerst soll man ein bereits vorhandenes Sudoku eingeben können und als Rückgabe das gelöste Sudoku erhalten.
+**Geplante Kernfunktionen:**
+* **Eingabe & Lösung:** Ein bestehendes Sudoku soll direkt im Terminal an den jeweiligen Positionen eingegeben werden können. Der Algorithmus löst das Rätsel und gibt das Ergebnis visuell im Terminal aus.
+* **Sudoku-Generator (Erweiterung):** Optional soll der Algorithmus selbst neue Sudokus generieren können, die anschließend entweder manuell oder automatisch gelöst werden können.
 
-Aktuell ist geplant, die Zahlen direkt im Terminal an den richtigen Positionen einzugeben, damit das Sudoku eingelesen werden kann. Danach wird das gelöste Sudoku wieder visuell im Terminal ausgegeben.
+---
 
-Zusätzlich ist eine Option geplant, mit der der Algorithmus selbst Sudokus erstellen kann. Diese können dann entweder von Hand gelöst werden, oder man lässt sie vom Algorithmus lösen.
+## 2. Seminar – 03.12.2026
 
-# 2. Semiar - 3.12.2026
+### Planung
+* Neues C-Projekt anlegen und auf GitHub einpflegen.
+* Kanban-Board (GitHub Projects) und Lerntagebuch einrichten.
+* Erste Issues formulieren und einplanen.
 
-## Planung
-Geplant war ein Projekt zu erstellen ins Github einzupflegen und ein Cnaban board sowie lerntagbebuch zu erstellen.
-Auch war Geplant die ersten ishues zu erstellen un zu verplanen 
-## Herausvorderungen
-Als schwierichkeit stellte sich heraus das projekt zu Abtrahieren nd daraus ishues zu erstellen die zugleich machbar aber nicht zu kleinteilig sind
-## Lösungsansätze
-ALs lösung haben ich die ishues erstellt und mich an das zu ereichende teilergebnis gehalten.
-## Ergebnisse
-C-Projekt in VSCode Erstellt und ins github gepusht Wiki und projekt in Gitub erstellt und mit ishues und dem lerntagebuch befüllt.
+### Herausforderungen
+Die größte Schwierigkeit bestand darin, das Projekt sinnvoll zu abstrahieren und in Aufgaben zu zerlegen. Es war nicht leicht, Issues zu formulieren, die einerseits gut umsetzbar und andererseits nicht zu kleinteilig sind.
 
+### Lösungsansätze
+Bei der Erstellung der Issues habe ich mich jeweils konsequent an den konkret zu erreichenden Teilergebnissen (Meilensteinen) orientiert.
 
-# 3. Semiar - 10.12.2026
+### Ergebnisse
+* C-Projekt in VS Code aufgesetzt und auf GitHub gepusht.
+* GitHub-Projekt (Kanban-Board) sowie das Wiki eingerichtet.
+* Erste Issues angelegt und das Lerntagebuch im Wiki eingepflegt.
 
-## Planung
-## Herausvorderungen
-## Lösungsansätze
-## Ergebnisse
+---
+
+## 3. Seminar – 10.12.2026
+
+### Planung
+* 
+
+### Herausforderungen
+* 
+
+### Lösungsansätze
+* 
+
+### Ergebnisse
+*
