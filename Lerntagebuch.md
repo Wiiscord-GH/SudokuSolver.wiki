@@ -22,7 +22,7 @@ Ziel des Projekts ist die Entwicklung eines Sudoku-Lösers in C.
 Die größte Schwierigkeit bestand darin, das Projekt sinnvoll zu abstrahieren und in Aufgaben zu zerlegen. Es war nicht leicht, Issues zu formulieren, die einerseits gut umsetzbar und andererseits nicht zu kleinteilig sind.
 
 ### Lösungsansätze
-Bei der Erstellung der Issues habe ich mich jeweils konsequent an den konkret zu erreichenden Teilergebnissen (Meilensteinen) orientiert.
+Bei der Erstellung der Issues habe ich mich jeweils konsequent an den konkret zu erreichenden Teilergebnissen orientiert.
 
 ### Ergebnisse
 * C-Projekt in VS Code aufgesetzt und auf GitHub gepusht.
