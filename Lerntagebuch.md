@@ -45,3 +45,25 @@ Durch die konsequente Anwendung der gelernten Grundlagen und eine klare Modulari
 
 ### Ergebnisse
 - Erste Funktion zur Menü-Ausgabe (*Menu Printer*) modular implementiert.
+
+---
+
+## 4. Seminar – 17.12.2026
+
+### Planung
+- Projektstruktur mit Header-Dateien (`.h`) und thematischen Ordnern (`display/`, `solver/`, `generator/`, `checker/`) sauber aufbauen.
+- `.gitignore` vervollständigen und unnötige Dateien aus dem Repository entfernen.
+- Fehlende GitHub-Issues ergänzen und bestehende Issues korrigieren.
+- Wiederverwendbare Terminal-Ausgabe für das 9×9-Sudoku-Grid implementieren.
+
+### Herausforderungen
+Anfangs war unklar, wie Header-Dateien in C richtig mit mehreren `.c`-Dateien kompiliert werden und wie ein 2D-Array (`int grid[9][9]`) sauber zwischen Funktionen übergeben wird. Außerdem trat unter macOS ein Darstellungsproblem auf, bei dem `system("clear")` vor der Grid-Ausgabe das vorherige Menü im Scrollback sichtbar ließ.
+
+### Lösungsansätze
+Durch getrennte `.h`- und `.c`-Dateien mit Include-Guards, eine klare Ordnerstruktur und das Umstellen der Menü-Logik auf `switch-case` wurde der Code deutlich übersichtlicher. Das Terminal-Clear-Problem ließ sich durch direkte ANSI-Escape-Codes (`\033[2J\033[3J\033[H`) mit `fflush(stdout)` zuverlässig beheben.
+
+### Ergebnisse
+- `.gitignore` erweitert und `.vscode/tasks.json` aus GitHub entfernt.
+- Projekt modular in `display/` (`menu.h/.c`, `grid.h/.c`) und `solver/` strukturiert sowie Menü auf `switch-case` umgestellt.
+- 9×9-Sudoku-Ausgabe (`printSudoku`) mit Unicode-Rahmen und `·` für Leerfelder (`0`) implementiert und getestet.
+- GitHub-Issues bereinigt, fehlende Aufgaben angelegt und den Projektstand im Kanban-Board aktualisiert.
